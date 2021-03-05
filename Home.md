@@ -25,7 +25,7 @@ This wiki is to be used as a complete reference for objectbatch object oriented 
     - [sub](https://github.com/rbaltrusch/objectbatch/wiki#sub)
 1) [Objects](https://github.com/rbaltrusch/objectbatch/wiki#objects)
     - [new](https://github.com/rbaltrusch/objectbatch/wiki#new)
-    - [\#](https://github.com/rbaltrusch/objectbatch/wiki#)
+    - [\#](https://github.com/rbaltrusch/objectbatch/wiki#bat)
     - [getattr](https://github.com/rbaltrusch/objectbatch/wiki#getattr)
 1) [Pointers](https://github.com/rbaltrusch/objectbatch/wiki#pointers)
     - [get_guid](https://github.com/rbaltrusch/objectbatch/wiki#get_guid)
