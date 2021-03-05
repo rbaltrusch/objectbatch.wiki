@@ -2,15 +2,104 @@ Welcome to the objectbatch wiki!
 
 This wiki is to be used as a complete reference for objectbatch object oriented concepts and their implementation and possible caveats, as well as a complete list of objectbatch inbuilt keywords, which can be used to define classes and handle their instances.
 
+# Object-oriented concepts
+
+## Basic functionality:
+- [Class definition](https://github.com/rbaltrusch/objectbatch/wiki/Class-definition)
+- [Class instances](https://github.com/rbaltrusch/objectbatch/wiki/Class-instances)
+- [Attributes](https://github.com/rbaltrusch/objectbatch/wiki/Attributes)
+- [Methods](https://github.com/rbaltrusch/objectbatch/wiki/Methods)
+
+## Extended functionality:
+- [Encapsulation](https://github.com/rbaltrusch/objectbatch/wiki/Encapsulation)
+- [Inheritance](https://github.com/rbaltrusch/objectbatch/wiki/Inheritance)
+- [Polymorphism](https://github.com/rbaltrusch/objectbatch/wiki/Polymorphism)
+- [Object composition](https://github.com/rbaltrusch/objectbatch/wiki/Object-composition)
+
+# Keywords
+
+1) [Class definition]()
+    - [class]()
+    - [object]()
+    - [super]()
+    - [sub]()
+1) [Objects]()
+    - [new]()
+    - [\#]()
+    - [getattr]()
+1) [Pointers]()
+    - [get_guid]()
+    - [get_new_ptr]()
+    - [getptr]()
+    - [get_new_objptr]()
+    - [getobjptr]()
+1) [Serialization]()
+    - [load]()
+    - [save]()
+
 ## Class definition
+
+This section contains the keywords that can be used for basic and extended functionality in class definition files.
 
 ### class
 
+This script **must** be called at the top of every class definition, as it forms the [class header](https://github.com/rbaltrusch/objectbatch/wiki/Class-header), which is required for objectbatch functionality to work as intended.
+
+A class header may be specified as follows:
+```batch
+call class %*
+%class%
+```
+
 ### object
+
+This is the base class which every class with no defined superclass inherits from. It contains:
+- a call to [get_new_objptr](https://github.com/rbaltrusch/objectbatch/wiki#get_new_objptr), which is required to instantiate a new object
+- a public method *\_\_dict\_\_*, which may be [inherited] by child classes.
+
+A [class header](https://github.com/rbaltrusch/objectbatch/wiki/Class-header) with no defined super class automatically inherits from object. For example:
+```batch
+set __super__=
+call class %*
+%class%
+```
 
 ### super
 
+The *super* keyword must be used in any method inherited from the parent class. For example, a class with no defined superclass **must** call *super* in its constructor in order to call the [*object*](https://github.com/rbaltrusch/objectbatch/wiki#object) constructor, from which it automatically inherits, as below:
+
+```batch
+call class %*
+%class%
+
+:public-construct
+	call super %*
+exit /b
+```
+
+Note here that the *super* call **must** always pass the full argument list:
+```batch
+call super %*
+```
+
 ### sub
+
+The *sub* keyword needs to be used to achieve [object composition](), with which an instance of one class can contain an attribute which contains an instance of another class. For example, the class *myClass* defines an instance attribute *b*, which contains an instance of class *myClass2*, as in the following class constructor for *myClass*:
+```batch
+::myClass class constructor
+
+:public-construct
+    call super %*
+    call sub myClass2 b construct
+    call %self%.a=1
+exit /b 0
+```
+
+If instances of *myClass2* have attributes b and c, if we define an instance *obj* of *myClass*, it would have the following attribute structure:
+
+    obj.a
+    obj.b.b
+    obj.b.c
 
 ## Objects
 
@@ -24,8 +113,27 @@ It is important for two reasons to use the *new* keyword instead of just calling
 
 ### \#
 
+The *\#* keyword is a utility script that can be used to call methods without specifying the class name, as below:
+```batch
+::instead of calling myClass.myMethod for the class instance obj this way...
+call myClass obj myMethod
+
+::we can use the # syntax, as below
+call # obj myMethod
+```
+
 ### getattr
 
+The *getattr* keyword is a utility script that can be used to extract the value of an instance attribute without using delayed expansion, as this is not always practical to do. It writes the value of the attribute into a variable called *attr*. For example, we can extract attribute *myAttr* from object *obj* by using:
+```batch
+call getattr obj myAttr
+echo %attr%
+```
+
+The alternative using delayed expansion would have been:
+```batch
+echo !%obj%.myAttr!
+```
 
 ## Pointers
 
