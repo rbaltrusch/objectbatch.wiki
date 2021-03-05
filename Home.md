@@ -111,7 +111,7 @@ It is important for two reasons to use the *new* keyword instead of just calling
 1) it clears the *self* pointer, so that a new pointer can be generated for the new object instance.
 1) it sets the type of the object using the magic attribute *\_\_class\_\_*.
 
-### \#
+### \#.bat
 
 The *\#* keyword is a utility script that can be used to call methods without specifying the class name, as below:
 ```batch
