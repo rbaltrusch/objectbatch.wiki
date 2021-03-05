@@ -18,24 +18,24 @@ This wiki is to be used as a complete reference for objectbatch object oriented 
 
 # Keywords
 
-1) [Class definition]()
-    - [class]()
-    - [object]()
-    - [super]()
-    - [sub]()
-1) [Objects]()
-    - [new]()
-    - [\#]()
-    - [getattr]()
-1) [Pointers]()
-    - [get_guid]()
-    - [get_new_ptr]()
-    - [getptr]()
-    - [get_new_objptr]()
-    - [getobjptr]()
-1) [Serialization]()
-    - [load]()
-    - [save]()
+1) [Class definition](https://github.com/rbaltrusch/objectbatch/wiki#class-definition)
+    - [class](https://github.com/rbaltrusch/objectbatch/wiki#class)
+    - [object](https://github.com/rbaltrusch/objectbatch/wiki#object)
+    - [super](https://github.com/rbaltrusch/objectbatch/wiki#super)
+    - [sub](https://github.com/rbaltrusch/objectbatch/wiki#sub)
+1) [Objects](https://github.com/rbaltrusch/objectbatch/wiki#objects)
+    - [new](https://github.com/rbaltrusch/objectbatch/wiki#new)
+    - [\#](https://github.com/rbaltrusch/objectbatch/wiki#)
+    - [getattr](https://github.com/rbaltrusch/objectbatch/wiki#getattr)
+1) [Pointers](https://github.com/rbaltrusch/objectbatch/wiki#pointers)
+    - [get_guid](https://github.com/rbaltrusch/objectbatch/wiki#get_guid)
+    - [getptr](https://github.com/rbaltrusch/objectbatch/wiki#getptr)
+    - [get_new_ptr](https://github.com/rbaltrusch/objectbatch/wiki#get_new_ptr)
+    - [get_new_objptr](https://github.com/rbaltrusch/objectbatch/wiki#get_new_objptr)
+    - [getobjptr](https://github.com/rbaltrusch/objectbatch/wiki#getobjptr)
+1) [Serialization](https://github.com/rbaltrusch/objectbatch/wiki#serialization)
+    - [save](https://github.com/rbaltrusch/objectbatch/wiki#save)
+    - [load](https://github.com/rbaltrusch/objectbatch/wiki#load)
 
 ## Class definition
 
@@ -84,7 +84,7 @@ call super %*
 
 ### sub
 
-The *sub* keyword needs to be used to achieve [object composition](), with which an instance of one class can contain an attribute which contains an instance of another class. For example, the class *myClass* defines an instance attribute *b*, which contains an instance of class *myClass2*, as in the following class constructor for *myClass*:
+The *sub* keyword needs to be used to achieve [object composition](https://github.com/rbaltrusch/objectbatch/wiki/Object-composition), with which an instance of one class can contain an attribute which contains an instance of another class. For example, the class *myClass* defines an instance attribute *b*, which contains an instance of class *myClass2*, as in the following class constructor for *myClass*:
 ```batch
 ::myClass class constructor
 
@@ -196,7 +196,7 @@ call objptr ptr self 1
 ::self is now equal to $234
 ```
 
-This functionality is important for object composition, as without it, every object contained in another object would provide flat, rather than nested, attribute access, with flat attribute access being undesirable. For example, if we have a class A defining attributes a and b, where b is another class B (which itself defines attributes c and d), nested and flat attribute structures would look as below:
+This functionality is important for [object composition](https://github.com/rbaltrusch/objectbatch/wiki/Object-composition), as without it, every object contained in another object would provide flat, rather than nested, attribute access, with flat attribute access being undesirable. For example, if we have a class A defining attributes a and b, where b is another class B (which itself defines attributes c and d), nested and flat attribute structures would look as below:
 
 Nested (desirable):
 
