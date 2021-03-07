@@ -27,6 +27,7 @@ This wiki is to be used as a complete reference for objectbatch object oriented 
     - [new](https://github.com/rbaltrusch/objectbatch/wiki#new)
     - [\#](https://github.com/rbaltrusch/objectbatch/wiki#bat)
     - [getattr](https://github.com/rbaltrusch/objectbatch/wiki#getattr)
+    - [clear](https://github.com/rbaltrusch/objectbatch/wiki#clear)
 1) [Pointers](https://github.com/rbaltrusch/objectbatch/wiki#pointers)
     - [get_guid](https://github.com/rbaltrusch/objectbatch/wiki#get_guid)
     - [getptr](https://github.com/rbaltrusch/objectbatch/wiki#getptr)
@@ -134,6 +135,18 @@ The alternative using delayed expansion would have been:
 ```batch
 echo !%obj%.myAttr!
 ```
+
+### clear
+
+The *clear* keyword can be used to remove an object, including all its attributes and pointer variable, from the environment. For example, to clear an object *a* of class *B*:
+```batch
+call new B a construct
+call clear a
+```
+
+If we assume that class *B* defines instance attributes *c* and *d* and that the instantiated pointer variable a is equal to $123, then we would delete:
+- the object pointer (a)
+- the object attributes ($123.c and $123.d)
 
 ## Pointers
 
