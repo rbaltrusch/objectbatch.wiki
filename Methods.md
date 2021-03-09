@@ -60,6 +60,10 @@ call # obj methodname hello
 
 In the example above, we are passing the input argument *hello* to the method *methodname*. The method may once again access that input argument by using the %~3 syntax.
 
+## Dynamic method definition
+
+Method definitions outside the class definition are not possible in objectbatch.
+
 ## More information
 
 More information can be found in the [home page](https://github.com/rbaltrusch/objectbatch/wiki), the [quick start page](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start) and the [examples](https://github.com/rbaltrusch/objectbatch/tree/master/examples).
