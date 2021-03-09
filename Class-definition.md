@@ -35,11 +35,11 @@ set __super__=myClass2
 call class %*
 %class%
 
-:public-__dict__ --> 1:objectname
+:public-__dict__
 	call super %*
 exit /b
 
-:public-construct --> 1:objectname
+:public-construct
 	call super %*
 	set %self%.a=0
 exit /b
