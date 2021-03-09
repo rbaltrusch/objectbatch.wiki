@@ -1,5 +1,16 @@
 # Quick start
 
+1) [Class definition](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#class-definition)
+1) [Instance attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#instance-attributes)
+1) [Instantiating objects](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#instantiating-objects)
+1) [Calling methods](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#calling-methods)
+    - [Passing input arguments to methods](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#passing-input-arguments-to-methods)
+1) [Deleting objects](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#deleting-objects)
+1) [Accessing attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#accessing-attributes)
+    - [Writing attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#writing-attributes)
+    - [Reading attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#writing-attributes)
+1) [More information](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#more-information)
+
 ## Class definition
 
 The shortest barebones class definition in objectbatch contains a [class header](https://github.com/rbaltrusch/objectbatch/wiki/Class-header) and a [class constructor](https://github.com/rbaltrusch/objectbatch/wiki/Class-definition#constructor), as follows:
