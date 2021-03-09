@@ -1,6 +1,6 @@
 # Pointers
 
-Objectbatch uses a pointer-like variable naming system to avoid overwriting the contents of instance attributes for istantiated objects. For example, we may instantiate a new object *obj* of type *object* using the following syntax:
+Objectbatch uses a pointer-like variable naming system to avoid overwriting the contents of instance attributes for instantiated objects. For example, we may instantiate a new object *obj* of type *object* using the following syntax:
 ```batch
 call new object obj construct
 ```
