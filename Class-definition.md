@@ -25,7 +25,7 @@ Finally, the constructor and other methods may be defined. The constructor **mus
 	call super %*
 exit /b
 ```
-Note the call to *super* inside the *construct* method, which calls the constructor of the direct superclass. Note that this is required even for classes that only inherit from *object*, as the object constructor needs to be inherited.
+Note the call to [*super*](https://github.com/rbaltrusch/objectbatch/wiki#super) inside the *construct* method, which calls the constructor of the direct superclass. Note that this is required even for classes that only inherit from *object*, as the object constructor needs to be inherited.
 
 ## Full class
 
