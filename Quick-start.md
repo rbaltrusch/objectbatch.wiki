@@ -8,7 +8,7 @@
 1) [Deleting objects](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#deleting-objects)
 1) [Accessing attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#accessing-attributes)
     - [Writing attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#writing-attributes)
-    - [Reading attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#writing-attributes)
+    - [Reading attributes](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#reading-attributes)
 1) [More information](https://github.com/rbaltrusch/objectbatch/wiki/Quick-start#more-information)
 
 ## Class definition
