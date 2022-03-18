@@ -128,6 +128,8 @@ call myClass obj myMethod
 call # obj myMethod
 ```
 
+As it also clears the *self* pointer, this should be the preferred method to call methods, as it is more robust and concise than the alternative. However, hard-coding a class name could be used to call a method from one class on objects of two different, but similar classes, which may be useful in some cases.
+
 ### getattr
 
 The *getattr* keyword is a utility script that can be used to extract the value of an instance attribute without using delayed expansion, as this is not always practical to do. It writes the value of the attribute into a variable called *attr*. For example, we can extract attribute *myAttr* from object *obj* by using:
