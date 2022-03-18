@@ -43,7 +43,9 @@ For example, we may define the following class headers for classes *MyClass* and
 set __super__=myClass2
 call class %*
 %class%
+```
 
+```batch
 ::class header for MyClass2.bat
 call class %*
 %class%
