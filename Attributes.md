@@ -41,7 +41,7 @@ set MyClass.attr2=0
 ```
 We can then instantiate these static class attributes using:
 ```batch
-call static_MyClass
+call static MyClass
 ```
 
 ## More information
