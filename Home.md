@@ -56,7 +56,7 @@ call class %*
 
 This is the base class which every class with no defined superclass inherits from. It contains:
 - a call to [get_new_objptr](https://github.com/rbaltrusch/objectbatch/wiki#get_new_objptr), which is required to instantiate a new object
-- a public method *\_\_dict\_\_*, which may be [inherited] by child classes.
+- a public method *\_\_dict\_\_*, which may be [inherited](https://github.com/rbaltrusch/objectbatch/wiki/Inheritance) by child classes.
 
 A [class header](https://github.com/rbaltrusch/objectbatch/wiki/Class-header) with no defined super class automatically inherits from object. For example:
 ```batch
