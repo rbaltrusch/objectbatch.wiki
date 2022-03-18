@@ -74,7 +74,7 @@ call class %*
 %class%
 
 :public-construct
-	call super %*
+    call super %*
 exit /b
 ```
 
